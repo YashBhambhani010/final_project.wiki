@@ -1,0 +1,1 @@
+This Wiki documents the progress made on the project I proposed for RS2 ; **"Traffic light and Pedestrian Detection using Duckiebot"**. There are 5 pages, one each for Week 8 to Week 12. Each page consists of the work done during the week, the problems faced and the corrective actions taken to rectify them and to move towards project completion.
